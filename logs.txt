@@ -1,0 +1,153 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1761230353.251996     420 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 1751 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3050 Ti Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 8.6
+2025-10-23 14:39:15,132 - IntimeModelSelector - INFO - model selection weights control: {}
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1761230358.703678     556 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 1751 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3050 Ti Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 8.6
+2025-10-23 14:39:19,260 - TBAnalyticsReceiver - INFO - Tensorboard records can be found in /tmp/nvflare/jobs/workdir/server/simulate_job/tb_events you can view it using `tensorboard --logdir=/tmp/nvflare/jobs/workdir/server/simulate_job/tb_events`
+2025-10-23 14:39:19,261 - FedAvg - INFO - Initializing BaseModelController workflow.
+2025-10-23 14:39:19,261 - FedAvg - INFO - Beginning model controller run.
+2025-10-23 14:39:19,262 - FedAvg - INFO - Start FedAvg.
+2025-10-23 14:39:19,262 - FedAvg - INFO - loading initial model from persistor
+/home/vijay/nvflare-env/lib/python3.12/site-packages/keras/src/layers/layer.py:421: UserWarning: `build()` was called on layer 'siamese_network', however the layer does not have a `build()` method implemented and it looks like it has unbuilt state. This will cause the layer to be marked as built, despite not being actually built, which may cause failures down the line. Make sure to implement a proper `build()` method.
+  warnings.warn(
+2025-10-23 14:39:19,279 - FedAvg - INFO - Round 0 started.
+2025-10-23 14:39:19,280 - FedAvg - INFO - Sampled clients: ['site-1', 'site-2']
+2025-10-23 14:39:19,280 - FedAvg - INFO - Sending task train to ['site-1', 'site-2']
+2025-10-23 14:39:22,993 - TaskScriptRunner - INFO - start task run() with full path: /tmp/nvflare/jobs/workdir/site-1/simulate_job/app_site-1/custom/src/SiameseNet_fl.py
+2025-10-23 14:39:22,996 - TaskScriptRunner - INFO - start task run() with full path: /tmp/nvflare/jobs/workdir/site-2/simulate_job/app_site-2/custom/src/SiameseNet_fl.py
+2025-10-23 14:39:23,224 - TFInProcessClientAPIExecutor - INFO - execute for task (train)
+2025-10-23 14:39:23,224 - TFInProcessClientAPIExecutor - INFO - send data to peer
+2025-10-23 14:39:23,226 - TFInProcessClientAPIExecutor - INFO - execute for task (train)
+2025-10-23 14:39:23,226 - TFInProcessClientAPIExecutor - INFO - send data to peer
+2025-10-23 14:39:23,226 - TFInProcessClientAPIExecutor - INFO - sending payload to peer
+2025-10-23 14:39:23,227 - TFInProcessClientAPIExecutor - INFO - sending payload to peer
+2025-10-23 14:39:23,228 - TFInProcessClientAPIExecutor - INFO - Waiting for result from peer
+2025-10-23 14:39:23,228 - TFInProcessClientAPIExecutor - INFO - Waiting for result from peer
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1761230368.068956     703 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 1390 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3050 Ti Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 8.6
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1761230368.105714     699 gpu_device.cc:2020] Created device /job:localhost/replica:0/task:0/device:GPU:0 with 835 MB memory:  -> device: 0, name: NVIDIA GeForce RTX 3050 Ti Laptop GPU, pci bus id: 0000:01:00.0, compute capability: 8.6
+2025-10-23 14:39:30,768 - TaskScriptRunner - INFO - <class 'DataGenerator.DataGenerator'> <class 'DataGenerator.DataGenerator'> <class 'dict'>
+2025-10-23 14:39:30,769 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-1', 'job_id': 'simulate_job'}
+2025-10-23 14:39:31,507 - TaskScriptRunner - INFO - <class 'DataGenerator.DataGenerator'> <class 'DataGenerator.DataGenerator'> <class 'dict'>
+2025-10-23 14:39:31,510 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-2', 'job_id': 'simulate_job'}
+Model: "siamese_network"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Layer (type)                         ┃ Output Shape                ┃         Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ feature_extractor (FeatureExtractor) │ (None, 22, 22, 32)          │           9,568 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ classification_head                  │ (None, 1)                   │         257,185 │
+│ (ClassificationHead)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ subtract (Subtract)                  │ ?                           │     0 (unbuilt) │
+└──────────────────────────────────────┴─────────────────────────────┴─────────────────┘
+ Total params: 266,753 (1.02 MB)
+ Trainable params: 266,753 (1.02 MB)
+ Non-trainable params: 0 (0.00 B)
+2025-10-23 14:39:31,535 - TaskScriptRunner - INFO - current_round=0
+2025-10-23 14:39:31,535 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-1', 'job_id': 'simulate_job'}
+Model: "siamese_network"
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┓
+┃ Layer (type)                         ┃ Output Shape                ┃         Param # ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━┩
+│ feature_extractor (FeatureExtractor) │ (None, 22, 22, 32)          │           9,568 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ classification_head                  │ (None, 1)                   │         257,185 │
+│ (ClassificationHead)                 │                             │                 │
+├──────────────────────────────────────┼─────────────────────────────┼─────────────────┤
+│ subtract (Subtract)                  │ ?                           │     0 (unbuilt) │
+└──────────────────────────────────────┴─────────────────────────────┴─────────────────┘
+ Total params: 266,753 (1.02 MB)
+ Trainable params: 266,753 (1.02 MB)
+ Non-trainable params: 0 (0.00 B)
+2025-10-23 14:39:32,206 - TaskScriptRunner - INFO - current_round=0
+2025-10-23 14:39:32,206 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-2', 'job_id': 'simulate_job'}
+I0000 00:00:1761230375.230698     819 device_compiler.h:196] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+I0000 00:00:1761230375.230877     800 device_compiler.h:196] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+153/153 - 5s - 34ms/step - accuracy: 0.6089 - loss: 0.6892
+2025-10-23 14:39:36,897 - TaskScriptRunner - INFO - Accuracy of the received model on round 0 on the validation images: 60.88643670082092 %
+153/153 - 5s - 30ms/step - accuracy: 0.6058 - loss: 0.6897
+2025-10-23 14:39:36,906 - TaskScriptRunner - INFO - Accuracy of the received model on round 0 on the validation images: 60.58006286621094 %
+1385/1385 ━━━━━━━━━━━━━━━━━━━━ 101s 68ms/step - accuracy: 0.8376 - loss: 0.3564 - val_accuracy: 0.9363 - val_loss: 0.1674
+2025-10-23 14:41:21,314 - TaskScriptRunner - INFO - Finished Training
+2025-10-23 14:41:21,375 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-1', 'job_id': 'simulate_job'}
+2025-10-23 14:41:21,375 - TaskScriptRunner - INFO - finished round: 0
+1385/1385 ━━━━━━━━━━━━━━━━━━━━ 102s 69ms/step - accuracy: 0.8329 - loss: 0.3665 - val_accuracy: 0.9334 - val_loss: 0.1800
+2025-10-23 14:41:22,035 - TaskScriptRunner - INFO - Finished Training
+2025-10-23 14:41:22,078 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-2', 'job_id': 'simulate_job'}
+2025-10-23 14:41:22,078 - TaskScriptRunner - INFO - finished round: 0
+2025-10-23 14:41:23,264 - FedAvg - INFO - aggregating 2 update(s) at round 0
+2025-10-23 14:41:23,273 - FedAvg - INFO - Start persist model on server.
+2025-10-23 14:41:24,989 - FedAvg - INFO - End persist model on server.
+2025-10-23 14:41:24,990 - FedAvg - INFO - Round 1 started.
+2025-10-23 14:41:24,990 - FedAvg - INFO - Sampled clients: ['site-1', 'site-2']
+2025-10-23 14:41:24,990 - FedAvg - INFO - Sending task train to ['site-1', 'site-2']
+2025-10-23 14:41:25,027 - TFInProcessClientAPIExecutor - INFO - execute for task (train)
+2025-10-23 14:41:25,027 - TFInProcessClientAPIExecutor - INFO - send data to peer
+2025-10-23 14:41:25,027 - TFInProcessClientAPIExecutor - INFO - sending payload to peer
+2025-10-23 14:41:25,028 - TFInProcessClientAPIExecutor - INFO - Waiting for result from peer
+2025-10-23 14:41:25,091 - TaskScriptRunner - INFO - current_round=1
+2025-10-23 14:41:25,092 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-2', 'job_id': 'simulate_job'}
+2025-10-23 14:41:25,441 - TFInProcessClientAPIExecutor - INFO - execute for task (train)
+2025-10-23 14:41:25,442 - TFInProcessClientAPIExecutor - INFO - send data to peer
+2025-10-23 14:41:25,442 - TFInProcessClientAPIExecutor - INFO - sending payload to peer
+2025-10-23 14:41:25,443 - TFInProcessClientAPIExecutor - INFO - Waiting for result from peer
+2025-10-23 14:41:25,881 - TaskScriptRunner - INFO - current_round=1
+2025-10-23 14:41:25,881 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-1', 'job_id': 'simulate_job'}
+153/153 - 1s - 9ms/step - accuracy: 0.8491 - loss: 0.3402
+2025-10-23 14:41:26,774 - TaskScriptRunner - INFO - Accuracy of the received model on round 1 on the validation images: 84.90604758262634 %
+153/153 - 1s - 9ms/step - accuracy: 0.8511 - loss: 0.3364
+2025-10-23 14:41:27,841 - TaskScriptRunner - INFO - Accuracy of the received model on round 1 on the validation images: 85.11029481887817 %
+1385/1385 ━━━━━━━━━━━━━━━━━━━━ 95s 69ms/step - accuracy: 0.8950 - loss: 0.2586 - val_accuracy: 0.9297 - val_loss: 0.1866
+2025-10-23 14:43:03,475 - TaskScriptRunner - INFO - Finished Training
+2025-10-23 14:43:03,511 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-1', 'job_id': 'simulate_job'}
+2025-10-23 14:43:03,511 - TaskScriptRunner - INFO - finished round: 1
+2025-10-23 14:43:03,820 - IntimeModelSelector - INFO - validation metric 0.8511029481887817 from client site-1
+1385/1385 ━━━━━━━━━━━━━━━━━━━━ 96s 69ms/step - accuracy: 0.8957 - loss: 0.2601 - val_accuracy: 0.9383 - val_loss: 0.1498
+2025-10-23 14:43:03,867 - TaskScriptRunner - INFO - Finished Training
+2025-10-23 14:43:03,918 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-2', 'job_id': 'simulate_job'}
+2025-10-23 14:43:03,919 - TaskScriptRunner - INFO - finished round: 1
+2025-10-23 14:43:04,073 - IntimeModelSelector - INFO - validation metric 0.8490604758262634 from client site-2
+2025-10-23 14:43:04,394 - IntimeModelSelector - INFO - new best validation metric at round 1: 0.8500817120075226
+2025-10-23 14:43:04,396 - FedAvg - INFO - aggregating 2 update(s) at round 1
+2025-10-23 14:43:04,404 - FedAvg - INFO - Start persist model on server.
+2025-10-23 14:43:04,679 - FedAvg - INFO - End persist model on server.
+2025-10-23 14:43:04,680 - FedAvg - INFO - Round 2 started.
+2025-10-23 14:43:04,680 - FedAvg - INFO - Sampled clients: ['site-1', 'site-2']
+2025-10-23 14:43:04,680 - FedAvg - INFO - Sending task train to ['site-1', 'site-2']
+2025-10-23 14:43:06,011 - TFInProcessClientAPIExecutor - INFO - execute for task (train)
+2025-10-23 14:43:06,012 - TFInProcessClientAPIExecutor - INFO - send data to peer
+2025-10-23 14:43:06,012 - TFInProcessClientAPIExecutor - INFO - sending payload to peer
+2025-10-23 14:43:06,012 - TFInProcessClientAPIExecutor - INFO - Waiting for result from peer
+2025-10-23 14:43:06,047 - TaskScriptRunner - INFO - current_round=2
+2025-10-23 14:43:06,047 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-1', 'job_id': 'simulate_job'}
+2025-10-23 14:43:06,202 - TFInProcessClientAPIExecutor - INFO - execute for task (train)
+2025-10-23 14:43:06,202 - TFInProcessClientAPIExecutor - INFO - send data to peer
+2025-10-23 14:43:06,202 - TFInProcessClientAPIExecutor - INFO - sending payload to peer
+2025-10-23 14:43:06,203 - TFInProcessClientAPIExecutor - INFO - Waiting for result from peer
+2025-10-23 14:43:06,427 - TaskScriptRunner - INFO - current_round=2
+2025-10-23 14:43:06,427 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-2', 'job_id': 'simulate_job'}
+153/153 - 2s - 11ms/step - accuracy: 0.9226 - loss: 0.1946
+2025-10-23 14:43:07,725 - TaskScriptRunner - INFO - Accuracy of the received model on round 2 on the validation images: 92.2589898109436 %
+153/153 - 1s - 8ms/step - accuracy: 0.9330 - loss: 0.1720
+2025-10-23 14:43:08,142 - TaskScriptRunner - INFO - Accuracy of the received model on round 2 on the validation images: 93.30065250396729 %
+1385/1385 ━━━━━━━━━━━━━━━━━━━━ 87s 63ms/step - accuracy: 0.9124 - loss: 0.2205 - val_accuracy: 0.9528 - val_loss: 0.1168
+2025-10-23 14:44:35,788 - TaskScriptRunner - INFO - Finished Training
+1380/1385 ━━━━━━━━━━━━━━━━━━━━ 0s 63ms/step - accuracy: 0.9091 - loss: 0.23422025-10-23 14:44:35,828 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-1', 'job_id': 'simulate_job'}
+2025-10-23 14:44:35,828 - TaskScriptRunner - INFO - finished round: 2
+1385/1385 ━━━━━━━━━━━━━━━━━━━━ 0s 63ms/step - accuracy: 0.9091 - loss: 0.23422025-10-23 14:44:36,108 - IntimeModelSelector - INFO - validation metric 0.922589898109436 from client site-1
+1385/1385 ━━━━━━━━━━━━━━━━━━━━ 89s 64ms/step - accuracy: 0.9123 - loss: 0.2241 - val_accuracy: 0.9163 - val_loss: 0.1919
+2025-10-23 14:44:37,492 - TaskScriptRunner - INFO - Finished Training
+2025-10-23 14:44:37,527 - TaskScriptRunner - INFO - system info is: {'site_name': 'site-2', 'job_id': 'simulate_job'}
+2025-10-23 14:44:37,527 - TaskScriptRunner - INFO - finished round: 2
+2025-10-23 14:44:37,872 - IntimeModelSelector - INFO - validation metric 0.9330065250396729 from client site-2
+2025-10-23 14:44:38,210 - IntimeModelSelector - INFO - new best validation metric at round 2: 0.9277982115745544
+2025-10-23 14:44:38,211 - FedAvg - INFO - aggregating 2 update(s) at round 2
+2025-10-23 14:44:38,216 - FedAvg - INFO - Start persist model on server.
+2025-10-23 14:44:38,567 - FedAvg - INFO - End persist model on server.
+2025-10-23 14:44:38,567 - FedAvg - INFO - Finished FedAvg.
+2025-10-23 14:44:39,056 - InProcessClientAPI - WARNING - ask to stop job: reason: END_RUN received
+2025-10-23 14:44:39,340 - InProcessClientAPI - WARNING - request to stop the job for reason END_RUN received
+2025-10-23 14:44:40,023 - InProcessClientAPI - WARNING - ask to stop job: reason: END_RUN received
+2025-10-23 14:44:40,034 - InProcessClientAPI - WARNING - request to stop the job for reason END_RUN received
