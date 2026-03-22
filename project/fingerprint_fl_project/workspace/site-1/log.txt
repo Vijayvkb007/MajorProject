@@ -1,0 +1,111 @@
+2026-02-14 12:29:24,603 - ClientTaskWorker - INFO - ClientTaskWorker started to run
+2026-02-14 12:29:24,740 - CoreCell - INFO - site-1.simulate_job: created backbone external connector to tcp://localhost:55899
+2026-02-14 12:29:24,740 - conn_manager - INFO - Connector [CH00001 ACTIVE tcp://localhost:55899] is starting
+2026-02-14 12:29:24,740 - Cell - INFO - Register blob CB for channel='server_command', topic='get_task'
+2026-02-14 12:29:24,741 - conn_manager - INFO - Connection [CN00002 127.0.0.1:37366 => 127.0.0.1:55899] is created: PID: 10338
+2026-02-14 12:29:24,741 - Cell - INFO - Register blob CB for channel='server_command', topic='submit_update'
+2026-02-14 12:29:24,843 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Request
+2026-02-14 12:29:24,844 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Abort
+2026-02-14 12:29:26,614 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Request
+2026-02-14 12:29:26,614 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Abort
+2026-02-14 12:29:26,614 - AuxRunner - INFO - registered aux handler for topic __end_run__
+2026-02-14 12:29:26,614 - AuxRunner - INFO - registered aux handler for topic __do_task__
+2026-02-14 12:29:26,614 - Cell - INFO - Register blob CB for channel='aux_communication', topic='*'
+2026-02-14 12:29:26,615 - AuxRunner - INFO - registered aux handler for topic __sync_runner__
+2026-02-14 12:29:26,615 - AuxRunner - INFO - registered aux handler for topic __job_heartbeat__
+2026-02-14 12:29:26,615 - AuxRunner - INFO - registered aux handler for topic __task_check__
+2026-02-14 12:29:27,134 - ClientRunner - INFO - [identity=site-1, run=simulate_job] - synced to parent server in 0.5186712741851807 seconds
+2026-02-14 12:29:27,134 - AuxRunner - INFO - registered aux handler for topic RM.RELIABLE_REQUEST
+2026-02-14 12:29:27,134 - AuxRunner - INFO - registered aux handler for topic RM.RELIABLE_REPLY
+2026-02-14 12:29:27,135 - ReliableMessage - INFO - enabled reliable message: max_request_workers=20 query_interval=2.0
+2026-02-14 12:29:27,135 - AuxRunner - INFO - registered aux handler for topic fed.event
+2026-02-14 12:29:27,135 - ClientRunner - INFO - [identity=site-1, run=simulate_job] - client runner started
+2026-02-14 12:29:27,136 - ClientTaskWorker - INFO - Initialize ClientRunner for client: site-1
+2026-02-14 12:29:27,159 - Communicator - INFO - Received from server. getTask: train size: 1.1MB (1070997 Bytes) time: 0.022570 seconds
+2026-02-14 12:29:27,159 - FederatedClient - INFO - pull_task completed. Task name:train Status:True 
+2026-02-14 12:29:27,159 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job] - got task assignment: name=train, id=c5033658-2b4e-4aba-b162-c8a2d7480ede
+2026-02-14 12:29:27,160 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - invoking task executor LearnerExecutor
+2026-02-14 12:29:27,160 - LearnerExecutor - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - Client trainer got task: train
+2026-02-14 12:29:27,161 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - Initializing Siamese Network...
+2026-02-14 12:29:28,712 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - Data Generators created. Train batches: 1385
+2026-02-14 12:29:35,398 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - Global Model Validation: Acc=0.4806, Loss=0.7030
+2026-02-14 12:31:45,021 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - Saved metrics to /home/vijay/Desktop/MajorProject/n-config/project/fingerprint_fl_project/workspace/site-1/client_training_metrics.json
+2026-02-14 12:31:45,027 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - finished processing task
+2026-02-14 12:31:45,031 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - start to send task result to server
+2026-02-14 12:31:45,031 - FederatedClient - INFO - Starting to push execute result.
+2026-02-14 12:31:45,152 - Communicator - INFO - SubmitUpdate to: server. size: 1.1MB (1070989 Bytes). time: 0.120491 seconds
+2026-02-14 12:31:45,152 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - task result sent to server
+2026-02-14 12:31:45,153 - ClientTaskWorker - INFO - Finished one task run for client: site-1 interval: 2 task_processed: True
+2026-02-14 12:31:47,172 - Communicator - INFO - Received from server. getTask: train size: 1.1MB (1070997 Bytes) time: 0.017899 seconds
+2026-02-14 12:31:47,172 - FederatedClient - INFO - pull_task completed. Task name:train Status:True 
+2026-02-14 12:31:47,173 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job] - got task assignment: name=train, id=a72be4d1-6832-4c47-92b4-cc8144dda3c7
+2026-02-14 12:31:47,173 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - invoking task executor LearnerExecutor
+2026-02-14 12:31:47,174 - LearnerExecutor - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - Client trainer got task: train
+2026-02-14 12:31:52,787 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - Global Model Validation: Acc=0.8280, Loss=0.3871
+2026-02-14 12:33:54,812 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - Saved metrics to /home/vijay/Desktop/MajorProject/n-config/project/fingerprint_fl_project/workspace/site-1/client_training_metrics.json
+2026-02-14 12:33:54,817 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - finished processing task
+2026-02-14 12:33:54,826 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - start to send task result to server
+2026-02-14 12:33:54,827 - FederatedClient - INFO - Starting to push execute result.
+2026-02-14 12:33:55,007 - Communicator - INFO - SubmitUpdate to: server. size: 1.1MB (1070989 Bytes). time: 0.179775 seconds
+2026-02-14 12:33:55,007 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - task result sent to server
+2026-02-14 12:33:55,008 - ClientTaskWorker - INFO - Finished one task run for client: site-1 interval: 2 task_processed: True
+2026-02-14 12:34:00,047 - Communicator - INFO - Received from server. getTask: train size: 1.1MB (1070997 Bytes) time: 0.020996 seconds
+2026-02-14 12:34:00,047 - FederatedClient - INFO - pull_task completed. Task name:train Status:True 
+2026-02-14 12:34:00,047 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job] - got task assignment: name=train, id=d85d8dfb-c9df-40cc-8752-c831130624b8
+2026-02-14 12:34:00,048 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - invoking task executor LearnerExecutor
+2026-02-14 12:34:00,048 - LearnerExecutor - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - Client trainer got task: train
+2026-02-14 12:34:06,069 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - Global Model Validation: Acc=0.9140, Loss=0.2135
+2026-02-14 12:36:14,486 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - Saved metrics to /home/vijay/Desktop/MajorProject/n-config/project/fingerprint_fl_project/workspace/site-1/client_training_metrics.json
+2026-02-14 12:36:14,487 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - finished processing task
+2026-02-14 12:36:14,491 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - start to send task result to server
+2026-02-14 12:36:14,491 - FederatedClient - INFO - Starting to push execute result.
+2026-02-14 12:36:14,678 - Communicator - INFO - SubmitUpdate to: server. size: 1.1MB (1070989 Bytes). time: 0.186947 seconds
+2026-02-14 12:36:14,678 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - task result sent to server
+2026-02-14 12:36:14,679 - ClientTaskWorker - INFO - Finished one task run for client: site-1 interval: 2 task_processed: True
+2026-02-14 12:36:19,711 - Communicator - INFO - Received from server. getTask: train size: 1.1MB (1070997 Bytes) time: 0.013584 seconds
+2026-02-14 12:36:19,711 - FederatedClient - INFO - pull_task completed. Task name:train Status:True 
+2026-02-14 12:36:19,711 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job] - got task assignment: name=train, id=50fc53a9-5faa-47a4-ace0-8b6cab141501
+2026-02-14 12:36:19,712 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - invoking task executor LearnerExecutor
+2026-02-14 12:36:19,712 - LearnerExecutor - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - Client trainer got task: train
+2026-02-14 12:36:27,098 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - Global Model Validation: Acc=0.9569, Loss=0.1063
+2026-02-14 12:38:30,916 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - Saved metrics to /home/vijay/Desktop/MajorProject/n-config/project/fingerprint_fl_project/workspace/site-1/client_training_metrics.json
+2026-02-14 12:38:30,920 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - finished processing task
+2026-02-14 12:38:30,928 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - start to send task result to server
+2026-02-14 12:38:30,929 - FederatedClient - INFO - Starting to push execute result.
+2026-02-14 12:38:31,120 - Communicator - INFO - SubmitUpdate to: server. size: 1.1MB (1070989 Bytes). time: 0.191507 seconds
+2026-02-14 12:38:31,121 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - task result sent to server
+2026-02-14 12:38:31,122 - ClientTaskWorker - INFO - Finished one task run for client: site-1 interval: 2 task_processed: True
+2026-02-14 12:38:33,136 - Communicator - INFO - Received from server. getTask: train size: 1.1MB (1070997 Bytes) time: 0.011935 seconds
+2026-02-14 12:38:33,136 - FederatedClient - INFO - pull_task completed. Task name:train Status:True 
+2026-02-14 12:38:33,136 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job] - got task assignment: name=train, id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1
+2026-02-14 12:38:33,137 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - invoking task executor LearnerExecutor
+2026-02-14 12:38:33,137 - LearnerExecutor - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - Client trainer got task: train
+2026-02-14 12:38:40,365 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - Global Model Validation: Acc=0.9690, Loss=0.0742
+2026-02-14 12:40:44,492 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - Saved metrics to /home/vijay/Desktop/MajorProject/n-config/project/fingerprint_fl_project/workspace/site-1/client_training_metrics.json
+2026-02-14 12:40:44,493 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - finished processing task
+2026-02-14 12:40:44,496 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - start to send task result to server
+2026-02-14 12:40:44,496 - FederatedClient - INFO - Starting to push execute result.
+2026-02-14 12:40:44,577 - Communicator - INFO - SubmitUpdate to: server. size: 1.1MB (1070989 Bytes). time: 0.080693 seconds
+2026-02-14 12:40:44,577 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - task result sent to server
+2026-02-14 12:40:44,578 - ClientTaskWorker - INFO - Finished one task run for client: site-1 interval: 2 task_processed: True
+2026-02-14 12:40:46,585 - Communicator - INFO - Received from server. getTask: train size: 1.1MB (1070997 Bytes) time: 0.006644 seconds
+2026-02-14 12:40:46,585 - FederatedClient - INFO - pull_task completed. Task name:train Status:True 
+2026-02-14 12:40:46,586 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job] - got task assignment: name=train, id=4dcde9a4-4fa5-48f8-a00a-07a93e912086
+2026-02-14 12:40:46,586 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - invoking task executor LearnerExecutor
+2026-02-14 12:40:46,586 - LearnerExecutor - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - Client trainer got task: train
+2026-02-14 12:40:53,874 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - Global Model Validation: Acc=0.9722, Loss=0.0667
+2026-02-14 12:42:59,878 - FingerprintLearner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - Saved metrics to /home/vijay/Desktop/MajorProject/n-config/project/fingerprint_fl_project/workspace/site-1/client_training_metrics.json
+2026-02-14 12:42:59,882 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - finished processing task
+2026-02-14 12:42:59,899 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - start to send task result to server
+2026-02-14 12:42:59,899 - FederatedClient - INFO - Starting to push execute result.
+2026-02-14 12:43:00,080 - Communicator - INFO - SubmitUpdate to: server. size: 1.1MB (1070989 Bytes). time: 0.180911 seconds
+2026-02-14 12:43:00,081 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - task result sent to server
+2026-02-14 12:43:00,081 - ClientTaskWorker - INFO - Finished one task run for client: site-1 interval: 2 task_processed: True
+2026-02-14 12:43:00,580 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job] - received request from Server to end current RUN
+2026-02-14 12:43:02,089 - FederatedClient - INFO - pull_task completed. Task name:__end_run__ Status:True 
+2026-02-14 12:43:02,090 - ClientRunner - INFO - [identity=site-1, run=simulate_job, peer=simulator_server, peer_run=simulate_job] - server asked to end the run
+2026-02-14 12:43:02,091 - ClientRunner - INFO - [identity=site-1, run=simulate_job] - started end-run events sequence
+2026-02-14 12:43:02,092 - ClientRunner - INFO - [identity=site-1, run=simulate_job] - ABOUT_TO_END_RUN fired
+2026-02-14 12:43:02,092 - ClientRunner - INFO - [identity=site-1, run=simulate_job] - Firing CHECK_END_RUN_READINESS ...
+2026-02-14 12:43:02,092 - ClientRunner - INFO - [identity=site-1, run=simulate_job] - END_RUN fired
+2026-02-14 12:43:02,093 - ClientTaskWorker - INFO - End the Simulator run.

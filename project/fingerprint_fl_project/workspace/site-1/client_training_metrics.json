@@ -1,0 +1,80 @@
+[
+    {
+        "round": "unknown",
+        "loss": [
+            0.3563837707042694
+        ],
+        "accuracy": [
+            0.8350180387496948
+        ],
+        "val_loss": [],
+        "val_accuracy": [],
+        "global_accuracy": 0.4805963933467865,
+        "global_loss": 0.7030094265937805
+    },
+    {
+        "round": "unknown",
+        "loss": [
+            0.263072669506073
+        ],
+        "accuracy": [
+            0.894607424736023
+        ],
+        "val_loss": [],
+        "val_accuracy": [],
+        "global_accuracy": 0.8280228972434998,
+        "global_loss": 0.38706856966018677
+    },
+    {
+        "round": "unknown",
+        "loss": [
+            0.20783792436122894
+        ],
+        "accuracy": [
+            0.9197653532028198
+        ],
+        "val_loss": [],
+        "val_accuracy": [],
+        "global_accuracy": 0.9140114188194275,
+        "global_loss": 0.21346145868301392
+    },
+    {
+        "round": "unknown",
+        "loss": [
+            0.17378494143486023
+        ],
+        "accuracy": [
+            0.9332807064056396
+        ],
+        "val_loss": [],
+        "val_accuracy": [],
+        "global_accuracy": 0.9569035768508911,
+        "global_loss": 0.10634539276361465
+    },
+    {
+        "round": "unknown",
+        "loss": [
+            0.1631537526845932
+        ],
+        "accuracy": [
+            0.9391696453094482
+        ],
+        "val_loss": [],
+        "val_accuracy": [],
+        "global_accuracy": 0.9689542651176453,
+        "global_loss": 0.074154794216156
+    },
+    {
+        "round": "unknown",
+        "loss": [
+            0.14796042442321777
+        ],
+        "accuracy": [
+            0.9447202086448669
+        ],
+        "val_loss": [],
+        "val_accuracy": [],
+        "global_accuracy": 0.9722222089767456,
+        "global_loss": 0.06666480749845505
+    }
+]

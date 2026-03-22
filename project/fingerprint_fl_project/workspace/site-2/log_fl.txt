@@ -1,0 +1,6 @@
+2026-02-14 12:29:27,194 - LearnerExecutor - INFO - [identity=site-2, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=07a31e0a-bc56-49a8-90ca-a0d0cab937d0] - Client trainer got task: train
+2026-02-14 12:31:47,293 - LearnerExecutor - INFO - [identity=site-2, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=74fe3c7e-af86-4d96-9e9e-57a43e8dc629] - Client trainer got task: train
+2026-02-14 12:34:01,751 - LearnerExecutor - INFO - [identity=site-2, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=69dab665-2cc4-407a-ba2b-c525629bd775] - Client trainer got task: train
+2026-02-14 12:36:19,443 - LearnerExecutor - INFO - [identity=site-2, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=cb9a7399-0bba-44f7-bf17-ff746d4862e0] - Client trainer got task: train
+2026-02-14 12:38:33,451 - LearnerExecutor - INFO - [identity=site-2, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=0bd81d4f-7055-40d9-b9e4-e39ccc436444] - Client trainer got task: train
+2026-02-14 12:40:46,359 - LearnerExecutor - INFO - [identity=site-2, run=simulate_job, peer=simulator_server, peer_run=simulate_job, task_name=train, task_id=52d80194-7a26-4a81-8f82-3d311f3084ff] - Client trainer got task: train

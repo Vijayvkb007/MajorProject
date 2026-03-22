@@ -1,0 +1,239 @@
+2026-02-14 12:29:16,861 - SimulatorRunner - INFO - Create the Simulator Server.
+2026-02-14 12:29:16,866 - CoreCell - INFO - server: creating listener on tcp://0:55899
+2026-02-14 12:29:16,979 - CoreCell - INFO - server: created backbone external listener for tcp://0:55899
+2026-02-14 12:29:16,980 - CoreCell - INFO - server: creating listener on tcp://0:43387
+2026-02-14 12:29:16,980 - CoreCell - INFO - server: created backbone external listener for tcp://0:43387
+2026-02-14 12:29:16,980 - conn_manager - INFO - Connector [CH00003 PASSIVE tcp://0:12260] is starting
+2026-02-14 12:29:17,481 - CoreCell - INFO - server: created backbone internal listener for tcp://localhost:12260
+2026-02-14 12:29:17,491 - conn_manager - INFO - Connector [CH00001 PASSIVE tcp://0:55899] is starting
+2026-02-14 12:29:17,493 - conn_manager - INFO - Connector [CH00002 PASSIVE tcp://0:43387] is starting
+2026-02-14 12:29:17,497 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Request
+2026-02-14 12:29:17,497 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Abort
+2026-02-14 12:29:17,497 - Cell - INFO - Register blob CB for channel='aux_communication', topic='*'
+2026-02-14 12:29:17,498 - SimulatorServer - INFO - max_reg_duration=60.0
+2026-02-14 12:29:17,504 - Cell - INFO - Register blob CB for channel='hci_channel', topic='*'
+2026-02-14 12:29:17,505 - hci - INFO - Admin Server is started
+2026-02-14 12:29:17,505 - SimulatorRunner - INFO - Deploy the Apps.
+2026-02-14 12:29:17,509 - SimulatorRunner - INFO - Create the simulate clients.
+2026-02-14 12:29:17,509 - Cell - INFO - Register blob CB for channel='server_command', topic='get_task'
+2026-02-14 12:29:17,510 - Cell - INFO - Register blob CB for channel='server_command', topic='submit_update'
+2026-02-14 12:29:17,510 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Request
+2026-02-14 12:29:17,510 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Abort
+2026-02-14 12:29:17,512 - ClientManager - INFO - Client: New client site-1@192.168.1.100 joined. Sent token: 25e855d1-dcd0-4c58-92f6-3984b3c7446c.  Total clients: 1
+2026-02-14 12:29:17,513 - FederatedClient - INFO - Successfully registered client:site-1 for project simulator_server. Token:25e855d1-dcd0-4c58-92f6-3984b3c7446c SSID:
+2026-02-14 12:29:17,513 - Cell - INFO - Register blob CB for channel='server_command', topic='get_task'
+2026-02-14 12:29:17,513 - Cell - INFO - Register blob CB for channel='server_command', topic='submit_update'
+2026-02-14 12:29:17,513 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Request
+2026-02-14 12:29:17,513 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Abort
+2026-02-14 12:29:17,514 - ClientManager - INFO - Client: New client site-2@192.168.1.100 joined. Sent token: b6a8c6d0-9472-49d3-b3eb-9dd9b61d7f5a.  Total clients: 2
+2026-02-14 12:29:17,514 - FederatedClient - INFO - Successfully registered client:site-2 for project simulator_server. Token:b6a8c6d0-9472-49d3-b3eb-9dd9b61d7f5a SSID:
+2026-02-14 12:29:17,514 - SimulatorRunner - INFO - Set the client status ready.
+2026-02-14 12:29:17,514 - SimulatorRunner - INFO - Deploy and start the Server App.
+2026-02-14 12:29:17,515 - Cell - INFO - Register blob CB for channel='server_command', topic='*'
+2026-02-14 12:29:17,515 - Cell - INFO - Register blob CB for channel='aux_communication', topic='*'
+2026-02-14 12:29:17,515 - ServerCommandAgent - INFO - ServerCommandAgent cell register_request_cb: server.simulate_job
+2026-02-14 12:29:21,669 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Request
+2026-02-14 12:29:21,669 - AuxRunner - INFO - registered aux handler for topic ObjectStreamer.Abort
+2026-02-14 12:29:21,669 - AuxRunner - INFO - registered aux handler for topic __sync_runner__
+2026-02-14 12:29:21,669 - AuxRunner - INFO - registered aux handler for topic __job_heartbeat__
+2026-02-14 12:29:21,670 - AuxRunner - INFO - registered aux handler for topic __task_check__
+2026-02-14 12:29:21,670 - AuxRunner - INFO - registered aux handler for topic RM.RELIABLE_REQUEST
+2026-02-14 12:29:21,671 - AuxRunner - INFO - registered aux handler for topic RM.RELIABLE_REPLY
+2026-02-14 12:29:21,671 - ReliableMessage - INFO - enabled reliable message: max_request_workers=20 query_interval=2.0
+2026-02-14 12:29:21,671 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job] - Server runner starting ...
+2026-02-14 12:29:21,672 - AuxRunner - INFO - registered aux handler for topic fed.event
+2026-02-14 12:29:21,672 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job] - starting workflow scatter_and_gather (<class 'nvflare.app_common.workflows.scatter_and_gather.ScatterAndGather'>) ...
+2026-02-14 12:29:21,672 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Initializing ScatterAndGather workflow for Federated Averaging.
+2026-02-14 12:29:21,679 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Workflow scatter_and_gather (<class 'nvflare.app_common.workflows.scatter_and_gather.ScatterAndGather'>) started
+2026-02-14 12:29:21,680 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Beginning ScatterAndGather training phase.
+2026-02-14 12:29:21,680 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 0 started.
+2026-02-14 12:29:21,680 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - scheduled task train
+2026-02-14 12:29:22,577 - SimulatorClientRunner - INFO - Start the clients run simulation.
+2026-02-14 12:29:23,579 - SimulatorClientRunner - INFO - Simulate Run client: site-1 on GPU group: None
+2026-02-14 12:29:23,582 - SimulatorClientRunner - INFO - Simulate Run client: site-2 on GPU group: None
+2026-02-14 12:29:24,741 - conn_manager - INFO - Connection [CN00005 127.0.0.1:55899 <= 127.0.0.1:37366] is created: PID: 10241
+2026-02-14 12:29:24,742 - conn_manager - INFO - Connection [CN00006 127.0.0.1:55899 <= 127.0.0.1:37380] is created: PID: 10241
+2026-02-14 12:29:27,138 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=07a31e0a-bc56-49a8-90ca-a0d0cab937d0] - assigned task to client site-2: name=train, id=07a31e0a-bc56-49a8-90ca-a0d0cab937d0
+2026-02-14 12:29:27,139 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=07a31e0a-bc56-49a8-90ca-a0d0cab937d0] - sent task assignment to client. client_name:site-2 task_id:07a31e0a-bc56-49a8-90ca-a0d0cab937d0
+2026-02-14 12:29:27,141 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - assigned task to client site-1: name=train, id=c5033658-2b4e-4aba-b162-c8a2d7480ede
+2026-02-14 12:29:27,141 - GetTaskCommand - INFO - return task to client.  client_name: site-2  task_name: train   task_id: 07a31e0a-bc56-49a8-90ca-a0d0cab937d0  sharable_header_task_id: 07a31e0a-bc56-49a8-90ca-a0d0cab937d0
+2026-02-14 12:29:27,142 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - sent task assignment to client. client_name:site-1 task_id:c5033658-2b4e-4aba-b162-c8a2d7480ede
+2026-02-14 12:29:27,149 - GetTaskCommand - INFO - return task to client.  client_name: site-1  task_name: train   task_id: c5033658-2b4e-4aba-b162-c8a2d7480ede  sharable_header_task_id: c5033658-2b4e-4aba-b162-c8a2d7480ede
+2026-02-14 12:31:45,040 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job] - got result from client site-1 for task: name=train, id=c5033658-2b4e-4aba-b162-c8a2d7480ede
+2026-02-14 12:31:45,041 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-1 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:31:45,042 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - Aggregation_weight missing for site-1 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:31:45,043 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - Contribution from site-1 ACCEPTED by the aggregator at round 0.
+2026-02-14 12:31:45,149 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=c5033658-2b4e-4aba-b162-c8a2d7480ede] - finished processing client result by scatter_and_gather
+2026-02-14 12:31:45,151 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-1   task_id:c5033658-2b4e-4aba-b162-c8a2d7480ede
+2026-02-14 12:31:45,204 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job] - got result from client site-2 for task: name=train, id=07a31e0a-bc56-49a8-90ca-a0d0cab937d0
+2026-02-14 12:31:45,204 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=07a31e0a-bc56-49a8-90ca-a0d0cab937d0] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-2 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:31:45,205 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=07a31e0a-bc56-49a8-90ca-a0d0cab937d0] - Aggregation_weight missing for site-2 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:31:45,206 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=07a31e0a-bc56-49a8-90ca-a0d0cab937d0] - Contribution from site-2 ACCEPTED by the aggregator at round 0.
+2026-02-14 12:31:45,276 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=07a31e0a-bc56-49a8-90ca-a0d0cab937d0] - finished processing client result by scatter_and_gather
+2026-02-14 12:31:45,276 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-2   task_id:07a31e0a-bc56-49a8-90ca-a0d0cab937d0
+2026-02-14 12:31:45,351 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - task train exit with status TaskCompletionStatus.OK
+2026-02-14 12:31:45,550 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start aggregation.
+2026-02-14 12:31:45,554 - DXOAggregator - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - aggregating 2 update(s) at round 0
+2026-02-14 12:31:45,556 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End aggregation.
+2026-02-14 12:31:45,557 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start persist model on server.
+2026-02-14 12:31:45,585 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End persist model on server.
+2026-02-14 12:31:45,585 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 0 finished.
+2026-02-14 12:31:45,655 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 1 started.
+2026-02-14 12:31:45,655 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - scheduled task train
+2026-02-14 12:31:47,159 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - assigned task to client site-1: name=train, id=a72be4d1-6832-4c47-92b4-cc8144dda3c7
+2026-02-14 12:31:47,160 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - sent task assignment to client. client_name:site-1 task_id:a72be4d1-6832-4c47-92b4-cc8144dda3c7
+2026-02-14 12:31:47,161 - GetTaskCommand - INFO - return task to client.  client_name: site-1  task_name: train   task_id: a72be4d1-6832-4c47-92b4-cc8144dda3c7  sharable_header_task_id: a72be4d1-6832-4c47-92b4-cc8144dda3c7
+2026-02-14 12:31:47,280 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=74fe3c7e-af86-4d96-9e9e-57a43e8dc629] - assigned task to client site-2: name=train, id=74fe3c7e-af86-4d96-9e9e-57a43e8dc629
+2026-02-14 12:31:47,281 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=74fe3c7e-af86-4d96-9e9e-57a43e8dc629] - sent task assignment to client. client_name:site-2 task_id:74fe3c7e-af86-4d96-9e9e-57a43e8dc629
+2026-02-14 12:31:47,281 - GetTaskCommand - INFO - return task to client.  client_name: site-2  task_name: train   task_id: 74fe3c7e-af86-4d96-9e9e-57a43e8dc629  sharable_header_task_id: 74fe3c7e-af86-4d96-9e9e-57a43e8dc629
+2026-02-14 12:33:54,836 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job] - got result from client site-1 for task: name=train, id=a72be4d1-6832-4c47-92b4-cc8144dda3c7
+2026-02-14 12:33:54,837 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-1 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:33:54,837 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - Aggregation_weight missing for site-1 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:33:54,837 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - Contribution from site-1 ACCEPTED by the aggregator at round 1.
+2026-02-14 12:33:55,005 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=a72be4d1-6832-4c47-92b4-cc8144dda3c7] - finished processing client result by scatter_and_gather
+2026-02-14 12:33:55,006 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-1   task_id:a72be4d1-6832-4c47-92b4-cc8144dda3c7
+2026-02-14 12:33:59,643 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job] - got result from client site-2 for task: name=train, id=74fe3c7e-af86-4d96-9e9e-57a43e8dc629
+2026-02-14 12:33:59,643 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=74fe3c7e-af86-4d96-9e9e-57a43e8dc629] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-2 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:33:59,644 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=74fe3c7e-af86-4d96-9e9e-57a43e8dc629] - Aggregation_weight missing for site-2 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:33:59,644 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=74fe3c7e-af86-4d96-9e9e-57a43e8dc629] - Contribution from site-2 ACCEPTED by the aggregator at round 1.
+2026-02-14 12:33:59,726 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=74fe3c7e-af86-4d96-9e9e-57a43e8dc629] - finished processing client result by scatter_and_gather
+2026-02-14 12:33:59,727 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-2   task_id:74fe3c7e-af86-4d96-9e9e-57a43e8dc629
+2026-02-14 12:33:59,816 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - task train exit with status TaskCompletionStatus.OK
+2026-02-14 12:33:59,825 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start aggregation.
+2026-02-14 12:33:59,826 - DXOAggregator - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - aggregating 2 update(s) at round 1
+2026-02-14 12:33:59,829 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End aggregation.
+2026-02-14 12:33:59,829 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start persist model on server.
+2026-02-14 12:33:59,845 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End persist model on server.
+2026-02-14 12:33:59,846 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 1 finished.
+2026-02-14 12:33:59,924 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 2 started.
+2026-02-14 12:33:59,924 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - scheduled task train
+2026-02-14 12:34:00,031 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - assigned task to client site-1: name=train, id=d85d8dfb-c9df-40cc-8752-c831130624b8
+2026-02-14 12:34:00,032 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - sent task assignment to client. client_name:site-1 task_id:d85d8dfb-c9df-40cc-8752-c831130624b8
+2026-02-14 12:34:00,033 - GetTaskCommand - INFO - return task to client.  client_name: site-1  task_name: train   task_id: d85d8dfb-c9df-40cc-8752-c831130624b8  sharable_header_task_id: d85d8dfb-c9df-40cc-8752-c831130624b8
+2026-02-14 12:34:01,736 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=69dab665-2cc4-407a-ba2b-c525629bd775] - assigned task to client site-2: name=train, id=69dab665-2cc4-407a-ba2b-c525629bd775
+2026-02-14 12:34:01,737 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=69dab665-2cc4-407a-ba2b-c525629bd775] - sent task assignment to client. client_name:site-2 task_id:69dab665-2cc4-407a-ba2b-c525629bd775
+2026-02-14 12:34:01,737 - GetTaskCommand - INFO - return task to client.  client_name: site-2  task_name: train   task_id: 69dab665-2cc4-407a-ba2b-c525629bd775  sharable_header_task_id: 69dab665-2cc4-407a-ba2b-c525629bd775
+2026-02-14 12:36:14,500 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job] - got result from client site-1 for task: name=train, id=d85d8dfb-c9df-40cc-8752-c831130624b8
+2026-02-14 12:36:14,501 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-1 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:36:14,502 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - Aggregation_weight missing for site-1 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:36:14,503 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - Contribution from site-1 ACCEPTED by the aggregator at round 2.
+2026-02-14 12:36:14,675 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=d85d8dfb-c9df-40cc-8752-c831130624b8] - finished processing client result by scatter_and_gather
+2026-02-14 12:36:14,675 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-1   task_id:d85d8dfb-c9df-40cc-8752-c831130624b8
+2026-02-14 12:36:17,348 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job] - got result from client site-2 for task: name=train, id=69dab665-2cc4-407a-ba2b-c525629bd775
+2026-02-14 12:36:17,348 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=69dab665-2cc4-407a-ba2b-c525629bd775] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-2 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:36:17,349 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=69dab665-2cc4-407a-ba2b-c525629bd775] - Aggregation_weight missing for site-2 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:36:17,349 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=69dab665-2cc4-407a-ba2b-c525629bd775] - Contribution from site-2 ACCEPTED by the aggregator at round 2.
+2026-02-14 12:36:17,426 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=69dab665-2cc4-407a-ba2b-c525629bd775] - finished processing client result by scatter_and_gather
+2026-02-14 12:36:17,426 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-2   task_id:69dab665-2cc4-407a-ba2b-c525629bd775
+2026-02-14 12:36:17,485 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - task train exit with status TaskCompletionStatus.OK
+2026-02-14 12:36:17,682 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start aggregation.
+2026-02-14 12:36:17,683 - DXOAggregator - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - aggregating 2 update(s) at round 2
+2026-02-14 12:36:17,684 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End aggregation.
+2026-02-14 12:36:17,685 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start persist model on server.
+2026-02-14 12:36:17,711 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End persist model on server.
+2026-02-14 12:36:17,712 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 2 finished.
+2026-02-14 12:36:17,783 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 3 started.
+2026-02-14 12:36:17,784 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - scheduled task train
+2026-02-14 12:36:19,433 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=cb9a7399-0bba-44f7-bf17-ff746d4862e0] - assigned task to client site-2: name=train, id=cb9a7399-0bba-44f7-bf17-ff746d4862e0
+2026-02-14 12:36:19,433 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=cb9a7399-0bba-44f7-bf17-ff746d4862e0] - sent task assignment to client. client_name:site-2 task_id:cb9a7399-0bba-44f7-bf17-ff746d4862e0
+2026-02-14 12:36:19,434 - GetTaskCommand - INFO - return task to client.  client_name: site-2  task_name: train   task_id: cb9a7399-0bba-44f7-bf17-ff746d4862e0  sharable_header_task_id: cb9a7399-0bba-44f7-bf17-ff746d4862e0
+2026-02-14 12:36:19,699 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - assigned task to client site-1: name=train, id=50fc53a9-5faa-47a4-ace0-8b6cab141501
+2026-02-14 12:36:19,699 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - sent task assignment to client. client_name:site-1 task_id:50fc53a9-5faa-47a4-ace0-8b6cab141501
+2026-02-14 12:36:19,700 - GetTaskCommand - INFO - return task to client.  client_name: site-1  task_name: train   task_id: 50fc53a9-5faa-47a4-ace0-8b6cab141501  sharable_header_task_id: 50fc53a9-5faa-47a4-ace0-8b6cab141501
+2026-02-14 12:38:30,940 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job] - got result from client site-1 for task: name=train, id=50fc53a9-5faa-47a4-ace0-8b6cab141501
+2026-02-14 12:38:30,941 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-1 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:38:30,941 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - Aggregation_weight missing for site-1 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:38:30,942 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - Contribution from site-1 ACCEPTED by the aggregator at round 3.
+2026-02-14 12:38:31,118 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=50fc53a9-5faa-47a4-ace0-8b6cab141501] - finished processing client result by scatter_and_gather
+2026-02-14 12:38:31,119 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-1   task_id:50fc53a9-5faa-47a4-ace0-8b6cab141501
+2026-02-14 12:38:31,344 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job] - got result from client site-2 for task: name=train, id=cb9a7399-0bba-44f7-bf17-ff746d4862e0
+2026-02-14 12:38:31,345 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=cb9a7399-0bba-44f7-bf17-ff746d4862e0] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-2 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:38:31,345 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=cb9a7399-0bba-44f7-bf17-ff746d4862e0] - Aggregation_weight missing for site-2 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:38:31,346 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=cb9a7399-0bba-44f7-bf17-ff746d4862e0] - Contribution from site-2 ACCEPTED by the aggregator at round 3.
+2026-02-14 12:38:31,428 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=cb9a7399-0bba-44f7-bf17-ff746d4862e0] - finished processing client result by scatter_and_gather
+2026-02-14 12:38:31,429 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-2   task_id:cb9a7399-0bba-44f7-bf17-ff746d4862e0
+2026-02-14 12:38:31,533 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - task train exit with status TaskCompletionStatus.OK
+2026-02-14 12:38:31,715 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start aggregation.
+2026-02-14 12:38:31,717 - DXOAggregator - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - aggregating 2 update(s) at round 3
+2026-02-14 12:38:31,718 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End aggregation.
+2026-02-14 12:38:31,719 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start persist model on server.
+2026-02-14 12:38:31,735 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End persist model on server.
+2026-02-14 12:38:31,735 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 3 finished.
+2026-02-14 12:38:31,816 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 4 started.
+2026-02-14 12:38:31,817 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - scheduled task train
+2026-02-14 12:38:33,128 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - assigned task to client site-1: name=train, id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1
+2026-02-14 12:38:33,129 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - sent task assignment to client. client_name:site-1 task_id:2a9eb364-0dde-4e08-b96e-9fccef9d85a1
+2026-02-14 12:38:33,130 - GetTaskCommand - INFO - return task to client.  client_name: site-1  task_name: train   task_id: 2a9eb364-0dde-4e08-b96e-9fccef9d85a1  sharable_header_task_id: 2a9eb364-0dde-4e08-b96e-9fccef9d85a1
+2026-02-14 12:38:33,437 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=0bd81d4f-7055-40d9-b9e4-e39ccc436444] - assigned task to client site-2: name=train, id=0bd81d4f-7055-40d9-b9e4-e39ccc436444
+2026-02-14 12:38:33,438 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=0bd81d4f-7055-40d9-b9e4-e39ccc436444] - sent task assignment to client. client_name:site-2 task_id:0bd81d4f-7055-40d9-b9e4-e39ccc436444
+2026-02-14 12:38:33,438 - GetTaskCommand - INFO - return task to client.  client_name: site-2  task_name: train   task_id: 0bd81d4f-7055-40d9-b9e4-e39ccc436444  sharable_header_task_id: 0bd81d4f-7055-40d9-b9e4-e39ccc436444
+2026-02-14 12:40:44,176 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job] - got result from client site-2 for task: name=train, id=0bd81d4f-7055-40d9-b9e4-e39ccc436444
+2026-02-14 12:40:44,176 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=0bd81d4f-7055-40d9-b9e4-e39ccc436444] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-2 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:40:44,177 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=0bd81d4f-7055-40d9-b9e4-e39ccc436444] - Aggregation_weight missing for site-2 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:40:44,178 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=0bd81d4f-7055-40d9-b9e4-e39ccc436444] - Contribution from site-2 ACCEPTED by the aggregator at round 4.
+2026-02-14 12:40:44,335 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=0bd81d4f-7055-40d9-b9e4-e39ccc436444] - finished processing client result by scatter_and_gather
+2026-02-14 12:40:44,336 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-2   task_id:0bd81d4f-7055-40d9-b9e4-e39ccc436444
+2026-02-14 12:40:44,501 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job] - got result from client site-1 for task: name=train, id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1
+2026-02-14 12:40:44,502 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-1 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:40:44,502 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - Aggregation_weight missing for site-1 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:40:44,502 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - Contribution from site-1 ACCEPTED by the aggregator at round 4.
+2026-02-14 12:40:44,575 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=2a9eb364-0dde-4e08-b96e-9fccef9d85a1] - finished processing client result by scatter_and_gather
+2026-02-14 12:40:44,576 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - task train exit with status TaskCompletionStatus.OK
+2026-02-14 12:40:44,576 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-1   task_id:2a9eb364-0dde-4e08-b96e-9fccef9d85a1
+2026-02-14 12:40:44,776 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start aggregation.
+2026-02-14 12:40:44,778 - DXOAggregator - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - aggregating 2 update(s) at round 4
+2026-02-14 12:40:44,780 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End aggregation.
+2026-02-14 12:40:44,781 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start persist model on server.
+2026-02-14 12:40:44,794 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End persist model on server.
+2026-02-14 12:40:44,794 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 4 finished.
+2026-02-14 12:40:44,865 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 5 started.
+2026-02-14 12:40:44,866 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - scheduled task train
+2026-02-14 12:40:46,348 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=52d80194-7a26-4a81-8f82-3d311f3084ff] - assigned task to client site-2: name=train, id=52d80194-7a26-4a81-8f82-3d311f3084ff
+2026-02-14 12:40:46,349 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, task_name=train, task_id=52d80194-7a26-4a81-8f82-3d311f3084ff] - sent task assignment to client. client_name:site-2 task_id:52d80194-7a26-4a81-8f82-3d311f3084ff
+2026-02-14 12:40:46,350 - GetTaskCommand - INFO - return task to client.  client_name: site-2  task_name: train   task_id: 52d80194-7a26-4a81-8f82-3d311f3084ff  sharable_header_task_id: 52d80194-7a26-4a81-8f82-3d311f3084ff
+2026-02-14 12:40:46,580 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - assigned task to client site-1: name=train, id=4dcde9a4-4fa5-48f8-a00a-07a93e912086
+2026-02-14 12:40:46,581 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - sent task assignment to client. client_name:site-1 task_id:4dcde9a4-4fa5-48f8-a00a-07a93e912086
+2026-02-14 12:40:46,581 - GetTaskCommand - INFO - return task to client.  client_name: site-1  task_name: train   task_id: 4dcde9a4-4fa5-48f8-a00a-07a93e912086  sharable_header_task_id: 4dcde9a4-4fa5-48f8-a00a-07a93e912086
+2026-02-14 12:42:59,911 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job] - got result from client site-1 for task: name=train, id=4dcde9a4-4fa5-48f8-a00a-07a93e912086
+2026-02-14 12:42:59,912 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-1 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:42:59,912 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - Aggregation_weight missing for site-1 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:42:59,913 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - Contribution from site-1 ACCEPTED by the aggregator at round 5.
+2026-02-14 12:43:00,079 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=4dcde9a4-4fa5-48f8-a00a-07a93e912086] - finished processing client result by scatter_and_gather
+2026-02-14 12:43:00,079 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-1   task_id:4dcde9a4-4fa5-48f8-a00a-07a93e912086
+2026-02-14 12:43:00,135 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job] - got result from client site-2 for task: name=train, id=52d80194-7a26-4a81-8f82-3d311f3084ff
+2026-02-14 12:43:00,135 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=52d80194-7a26-4a81-8f82-3d311f3084ff] - NUM_STEPS_CURRENT_ROUND missing in meta of DXO from site-2 and set to default value, 1.0.  This kind of message will show 10 times at most.
+2026-02-14 12:43:00,136 - DXOAggregator - WARNING - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=52d80194-7a26-4a81-8f82-3d311f3084ff] - Aggregation_weight missing for site-2 and set to default value, 1.0 This kind of message will show 10 times at most.
+2026-02-14 12:43:00,136 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=52d80194-7a26-4a81-8f82-3d311f3084ff] - Contribution from site-2 ACCEPTED by the aggregator at round 5.
+2026-02-14 12:43:00,214 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job, peer_rc=OK, task_name=train, task_id=52d80194-7a26-4a81-8f82-3d311f3084ff] - finished processing client result by scatter_and_gather
+2026-02-14 12:43:00,214 - SubmitUpdateCommand - INFO - submit_update process. client_name:site-2   task_id:52d80194-7a26-4a81-8f82-3d311f3084ff
+2026-02-14 12:43:00,279 - WFCommServer - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - task train exit with status TaskCompletionStatus.OK
+2026-02-14 12:43:00,479 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start aggregation.
+2026-02-14 12:43:00,479 - DXOAggregator - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - aggregating 2 update(s) at round 5
+2026-02-14 12:43:00,480 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End aggregation.
+2026-02-14 12:43:00,480 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Start persist model on server.
+2026-02-14 12:43:00,495 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - End persist model on server.
+2026-02-14 12:43:00,495 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Round 5 finished.
+2026-02-14 12:43:00,577 - ScatterAndGather - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Finished ScatterAndGather Training.
+2026-02-14 12:43:00,578 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Workflow: scatter_and_gather finalizing ...
+2026-02-14 12:43:00,578 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - ABOUT_TO_END_RUN fired
+2026-02-14 12:43:00,579 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Firing CHECK_END_RUN_READINESS ...
+2026-02-14 12:43:00,580 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - END_RUN fired
+2026-02-14 12:43:00,580 - ReliableMessage - INFO - ReliableMessage is shutdown
+2026-02-14 12:43:00,580 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - Server runner finished.
+2026-02-14 12:43:01,239 - SimulatorServer - INFO - Server app stopped.
+
+
+2026-02-14 12:43:01,243 - hci - INFO - Admin Server is stopped!
+2026-02-14 12:43:01,243 - SimulatorServer - INFO - shutting down server
+2026-02-14 12:43:01,244 - SimulatorServer - INFO - canceling sync locks
+2026-02-14 12:43:01,244 - SimulatorServer - INFO - server off
+2026-02-14 12:43:02,086 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-1, peer_run=simulate_job] - server runner is finalizing - asked client to end the run
+2026-02-14 12:43:02,087 - GetTaskCommand - INFO - return task to client.  client_name: site-1  task_name: __end_run__   task_id:   sharable_header_task_id: 
+2026-02-14 12:43:02,175 - conn_manager - INFO - Connection [CN00005 Not Connected] is closed PID: 10241
+2026-02-14 12:43:02,220 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather, peer=site-2, peer_run=simulate_job] - server runner is finalizing - asked client to end the run
+2026-02-14 12:43:02,221 - GetTaskCommand - INFO - return task to client.  client_name: site-2  task_name: __end_run__   task_id:   sharable_header_task_id: 
+2026-02-14 12:43:02,288 - conn_manager - INFO - Connection [CN00006 Not Connected] is closed PID: 10241
+2026-02-14 12:43:02,296 - FederatedClient - INFO - Shutting down client run: site-1
+2026-02-14 12:43:02,296 - FederatedClient - INFO - Shutting down client run: site-2
+2026-02-14 12:43:02,297 - ServerRunner - INFO - [identity=simulator_server, run=simulate_job, wf=scatter_and_gather] - asked to abort - triggered abort_signal to stop the RUN
+2026-02-14 12:43:06,724 - MPM - INFO - MPM: Good Bye!

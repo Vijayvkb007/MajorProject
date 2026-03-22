@@ -1,0 +1,20 @@
+{
+    "name": "fingerprint_job",
+    "resource_spec": {},
+    "deploy_map": {
+        "app": [
+            "@ALL"
+        ]
+    },
+    "min_clients": 2,
+    "job_folder_name": "fingerprint_job",
+    "byoc": true,
+    "job_clients": [
+        {
+            "name": "site-1"
+        },
+        {
+            "name": "site-2"
+        }
+    ]
+}
