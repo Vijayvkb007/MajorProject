@@ -7,3 +7,7 @@
 ### Server Side
 1. Server config is more of configuring the aggregator and other requirements for FL, so for custom code for aggregator and other things should be changed here.
 2. 
+
+### Jobs Side
+1. Have changed the meta.conf to take single client, may need to change this
+2. Changed min_client config in cofig_fed_client.json
