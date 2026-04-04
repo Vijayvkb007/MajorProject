@@ -1,0 +1,35 @@
+api_version: 3
+name: PPBioRec
+description: Privacy Preserving Biometrics Recognition using FL.
+
+participants:
+  - name: linux-hunter.tail957bf3.ts.net 
+    type: server
+    org: nitk
+    fed_learn_port: 8002
+    admin_port: 8003
+  - name: site-1
+    type: client
+    org: nitk
+  - name: site-2
+    type: client
+    org: nitk
+  - name: vijay.project.mail007@gmail.com 
+    type: admin
+    org: nitk
+    role: project_admin
+
+  builders:
+    - path: nvflare.lighter.impl.workspace.WorkspaceBuilder
+      args:
+        template_file:
+          - master_template.yml
+          - aws_template.yml
+          - azure_template.yml
+    - path: nvflare.lighter.impl.static_file.StaticFileBuilder
+      args:
+        config_folder: config
+    - path: nvflare.lighter.impl.cert.CertBuilder
+    - path: nvflare.lighter.impl.signature.SignatureBuilder
+
+
